@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "arkcraft:raw_dino_meat"
+  },
+  "result": "arkcraft:cooked_dino_meat",
+  "experience": 0.35,
+  "cookingtime": 200
+}

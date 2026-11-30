@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "arkcraft:block/ark_berry_bush_stage3"
+  }
+}

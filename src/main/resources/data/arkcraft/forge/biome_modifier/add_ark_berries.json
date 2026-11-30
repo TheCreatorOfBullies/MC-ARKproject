@@ -1,0 +1,8 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": [
+    "arkcraft:ark_berry_patch"
+  ],
+  "step": "vegetal_decoration"
+}

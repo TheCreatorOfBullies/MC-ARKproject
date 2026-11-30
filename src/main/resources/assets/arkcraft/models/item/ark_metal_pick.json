@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "arkcraft:item/ark_metal_pick"
+  }
+}

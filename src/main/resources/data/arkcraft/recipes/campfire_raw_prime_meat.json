@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "ingredient": {
+    "item": "arkcraft:raw_prime_meat"
+  },
+  "result": "arkcraft:cooked_prime_meat",
+  "experience": 0.35,
+  "cookingtime": 400
+}

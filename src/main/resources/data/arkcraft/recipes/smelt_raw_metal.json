@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "arkcraft:raw_metal"
+  },
+  "result": "arkcraft:metal_ingot",
+  "experience": 0.7,
+  "cookingtime": 200
+}
