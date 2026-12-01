@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "arkcraft:rich_metal_node",
+    "arkcraft:ark_crystal_cluster",
+    "arkcraft:ark_obsidian_deposit",
+    "arkcraft:river_flint_rock",
+    "arkcraft:mortar_and_pestle",
+    "arkcraft:smithy_table"
+  ]
+}

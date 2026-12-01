@@ -1,0 +1,9 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": [
+    "arkcraft:ark_metal_nodes",
+    "arkcraft:ark_obsidian_deposits"
+  ],
+  "step": "underground_ores"
+}

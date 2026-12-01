@@ -1,0 +1,8 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_mountain",
+  "features": [
+    "arkcraft:ark_crystal_patch"
+  ],
+  "step": "vegetal_decoration"
+}

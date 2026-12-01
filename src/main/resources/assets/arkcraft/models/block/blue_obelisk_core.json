@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "arkcraft:block/blue_obelisk_core"
+  }
+}

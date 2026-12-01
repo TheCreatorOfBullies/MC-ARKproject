@@ -1,3 +1,17 @@
+# Build & dependencies
 node_modules/
 dist/
+build/
+out/
+target/
+.gradle/
 .vercel/
+__pycache__/
+*.pyc
+
+# IDE & OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
