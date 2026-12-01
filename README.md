@@ -1,4 +1,4 @@
-# ARKCraft: Survival Evolved × Minecraft Java 1.20.1 (Forge)
+# MC-ARKproject (ARKCraft: Minecraft Java 1.20.1 × ARK: Survival Evolved)
 
 Полноценный кроссовер-мод для **Minecraft Java Edition 1.20.1 (Forge 47.x)**, переносящий ключевые механики, атмосферу, выживание, приручение, кастомизацию выжившего, оружие и микро-воксельных динозавров из **ARK: Survival Evolved** прямо в Minecraft с интерфейсом, адаптированным под стиль MC Java.
 
@@ -9,10 +9,10 @@
 В репозиторий уже встроены официальный **Gradle Wrapper** и плагин **Foojay Toolchain** (если на ПК ещё не установлена **Java 17**, сборщик скачает нужный JDK автоматически).
 
 ### На Windows:
-1. Скачай или клонируй эту ветку репозитория на ПК:
+1. Скачай архив этой ветки на GitHub (**Code → Download ZIP**) или клонируй её:
    ```bash
-   git clone -b arena/a6569715-thefallenone https://github.com/TheCreatorOfBullies/TheFallenOne.git
-   cd TheFallenOne
+   git clone -b arena/a6569715-thefallenone https://github.com/TheCreatorOfBullies/MC-ARKproject.git
+   cd MC-ARKproject
    ```
 2. Дважды кликни по файлу **`BUILD_MOD.bat`**.
 3. По завершении сборки готовый реобфусцированный файл мода появится в папке:
